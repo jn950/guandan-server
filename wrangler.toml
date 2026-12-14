@@ -1,0 +1,11 @@
+name = "guandan-server"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+[[durable_objects.bindings]]
+name = "GUANDAN_ROOM"
+class_name = "GuandanRoom"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["GuandanRoom"]
