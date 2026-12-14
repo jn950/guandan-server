@@ -2,8 +2,6 @@
 
 一个**零前端构建依赖**、基于 **纯静态 HTML 前端 + Cloudflare Workers（Durable Objects）WebSocket 后端** 的轻量级掼蛋实时联机项目。适合部署在普通虚拟主机/静态托管空间与 Cloudflare 免费版边缘节点上，供亲友线上组局切磋。
 
-> 在线体验示例：`https://my9.ltd/game/guandan_online.html`
-
 ---
 
 ## 核心特性
@@ -77,5 +75,5 @@
 
 ## License
 
-基于 [MIT License](https://opensource.org/licenses/MIT) 开源，仅供合法学习与非营利交流使用。
+基于 [MIT License](https://opensource.org/licenses/MIT) 开源，仅供合法学习与非营利交流使用，如对您有所帮助请点亮小星星以示支持。
 
